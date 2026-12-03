@@ -262,17 +262,85 @@ export const scheduleItems: ScheduleModel[] = [
         title: 'Konstituierende Sitzung des Rates',
         location: 'Saal EMPORE',
         summary: [
-            'Mit der konstituierenden Sitzung beginnt die Arbeit des neu gewählten Rates der Stadt Buchholz in der neuen Wahlperiode.',
+            'Der neu gewählte Rat der Stadt Buchholz hat seine Arbeit für die Wahlperiode 2026–2031 aufgenommen. Im Mittelpunkt standen die Wahl politischer Funktionsträger, die Besetzung der Ausschüsse sowie die Vorstellung des Doppelhaushalts 2027/2028.',
         ],
         introduction: [
-            'Im Mittelpunkt stehen die organisatorischen und personellen Grundlagen für die politische Arbeit der neuen Wahlperiode.',
+            'Am 9. November 2026 kam der neu gewählte Buchholzer Stadtrat erstmals zusammen. Gemeinsam mit dem neuen **Bürgermeister Dr. Michael Riedel** wurden die **personellen und organisatorischen Weichen für die kommenden fünf Jahre** gestellt.',
+            'Neben der Konstituierung des Rates standen die Wahleinsprüche zur Kommunalwahl und ein erster Ausblick auf die finanzielle Entwicklung der Stadt auf der Tagesordnung.',
         ],
         sections: [
             {
                 title: 'Konstituierung des neuen Rates',
                 paragraphs: [
-                    'Die konstituierende Sitzung dient dazu, die organisatorischen Grundlagen für die Arbeit des neu gewählten Stadtrates zu schaffen.',
-                    'Dazu gehören insbesondere die Besetzung politischer Funktionen und Gremien sowie weitere organisatorische Entscheidungen für die neue Wahlperiode.',
+                    'Sigrid Spieker (CDU) wurde erneut zur Ratsvorsitzenden gewählt. Ihre neue Stellvertreterin ist Sonja Hesse (Bündnis 90/Die Grünen).',
+                    'Mit Jan Bauer (CDU) und Philip Schlumbohm (Bündnis 90/Die Grünen) wurden zudem zwei ehrenamtliche stellvertretende Bürgermeister gewählt, die Bürgermeister Michael Riedel unter anderem bei repräsentativen Aufgaben vertreten.',
+                    'Auch die Geschäftsordnung für die neue Wahlperiode war Gegenstand der Sitzung. Sie regelt neben der Arbeit des Stadtrates auch die Abläufe in den Ausschüssen und Ortsräten.',
+                ],
+            },
+            {
+                title: 'Fraktionen und Gruppen im Stadtrat',
+                paragraphs: [
+                    'Der neue Stadtrat besteht aus 40 gewählten Ratsmitgliedern sowie dem Bürgermeister. Durch Zusammenschlüsse einzelner Parteien und Mandatsträger sind neue politische Gruppen entstanden.',
+                    {
+                        type: 'list',
+                        items: [
+                            'CDU: 11 Sitze',
+                            'Bündnis 90/Die Grünen: 7 Sitze',
+                            'AfD: 5 Sitze',
+                            'SPD: 4 Sitze',
+                            'Gruppe Buchholzer Liste/Volt: 4 Sitze',
+                            'Gruppe FDP/Freie Bürger Buchholz/Bernhard Unger: 4 Sitze',
+                            'WIR für Buchholz: 2 Sitze',
+                            'Die Linke: 2 Sitze',
+                        ],
+                    },
+                    'Die Zusammensetzung der Fraktionen und Gruppen bildet die Grundlage für die Verteilung der Sitze in den politischen Ausschüssen.',
+                ],
+            },
+            {
+                title: 'Verwaltungsausschuss und Fachausschüsse',
+                paragraphs: [
+                    'Für die neue Wahlperiode standen die Zusammensetzung des Verwaltungsausschusses sowie die Bildung und Besetzung der Fachausschüsse auf der Tagesordnung.',
+                    'Vorgesehen waren zehn Beigeordnete im Verwaltungsausschuss und eine Erhöhung der Anzahl stimmberechtigter Ratsmitglieder in den Fachausschüssen von neun auf elf.',
+                    'Die Fachausschüsse beraten unter anderem über Stadtentwicklung, Mobilität, Finanzen, Bauvorhaben, Feuerwehr, Schulen, Sport und soziale Einrichtungen. Ihre Arbeit ist damit auch für zahlreiche Projekte in den Ortschaften von Bedeutung.',
+                ],
+            },
+            {
+                title: 'Wahleinsprüche zur Kommunalwahl',
+                paragraphs: [
+                    'Gegenstand der Sitzung waren mehrere Einsprüche im Zusammenhang mit der Kommunalwahl vom 13. September 2026. Hintergrund waren unter anderem der Einsatz einer gleichzeitig kandidierenden Wahlhelferin in Trelde sowie vermutete Unstimmigkeiten bei einem Briefwahlbezirk in Steinbeck.',
+                    'Die Stadtverwaltung empfahl, die Einsprüche zurückzuweisen. Nach ihrer Prüfung lagen keine Hinweise auf eine Verfälschung der Wahlergebnisse vor. Für zukünftige Wahlen sollen zusätzliche Kontrollmaßnahmen eingeführt werden.',
+                ],
+            },
+            {
+                title: 'Besetzung weiterer städtischer Gremien',
+                paragraphs: [
+                    'Weitere Tagesordnungspunkte betrafen die Besetzung der Aufsichtsräte der Wirtschaftsbetriebe und der EMPORE, der Elternbeiräte städtischer Kindertagesstätten sowie zahlreicher weiterer Beiräte, Kommissionen und Jurys.',
+                    'Dazu zählen unter anderem der Klimabeirat und die Gesellschafterversammlung der Kommunalen Wohnungsbaugesellschaft des Landkreises Harburg.',
+                ],
+            },
+            {
+                title: 'Vorstellung des Doppelhaushalts 2027/2028',
+                paragraphs: [
+                    'Die Stadtverwaltung stellte den Entwurf des Doppelhaushalts für die Jahre 2027 und 2028 vor. Trotz erwarteter Mehreinnahmen bleibt die finanzielle Lage der Stadt angespannt.',
+                    {
+                        type: 'list',
+                        items: [
+                            'Geplanter Jahresfehlbetrag 2027: rund 1,6 Mio. Euro',
+                            'Geplanter Jahresfehlbetrag 2028: rund 2,4 Mio. Euro',
+                            'Geplante Investitionen bis 2031: rund 123,4 Mio. Euro',
+                            'Geplante Nettoneuverschuldung bis 2031: rund 66,2 Mio. Euro',
+                        ],
+                    },
+                    'Investitionsschwerpunkte sind insbesondere Schulen und Sporthallen, Kindertagesstätten, Feuerwehren, Straßenbau und Abwasserinfrastruktur.',
+                    'Die Verwaltung empfiehlt angesichts der finanziellen Entwicklung, weitere Einsparmöglichkeiten zu prüfen und die bereits beschlossenen Maßnahmen zur Haushaltskonsolidierung fortzuführen.',
+                ],
+            },
+            {
+                title: 'Ausblick auf die Haushaltsberatungen',
+                paragraphs: [
+                    'Ab Dezember 2026 soll der Doppelhaushalt in den Fachausschüssen und Ortsräten beraten werden. Damit erhält auch der Ortsrat Sprötze Gelegenheit, sich mit den für die Ortschaft relevanten Haushaltsansätzen und Investitionsvorhaben zu befassen.',
+                    'Die Verabschiedung des Doppelhaushalts durch den Stadtrat ist für Februar 2027 vorgesehen.',
                 ],
             },
         ],
