@@ -60,10 +60,15 @@ export function ScheduleOverviewPage({
         [now, items],
     );
 
-    // dependent on show more status show either all upcoming or only the first one
+    const firstUpcomingDate = upcomingSchedule[0]?.date;
+    const firstDayUpcomingSchedule = upcomingSchedule.filter(
+        (item) => item.date === firstUpcomingDate,
+    );
+
+    // Keep all appointments on the next date visible when the list is collapsed.
     const visibleUpcomingSchedule = showAllUpcoming
         ? upcomingSchedule
-        : upcomingSchedule.slice(0, 1);
+        : firstDayUpcomingSchedule;
 
     return (
         <>
@@ -80,19 +85,19 @@ export function ScheduleOverviewPage({
             <MainSectionContainer>
                 <MainSectionHeader
                     eyebrow="Anstehend"
-                    title="Der nächste Termin"
+                    title={firstDayUpcomingSchedule.length === 1 ? 'Nächster Termin' : 'Nächste Termine'}
                 />
                 <MainSectionCardList>
                     {visibleUpcomingSchedule.map((item) => (
                         <MainSectionCard item={item} key={item.id} />
                     ))}
                 </MainSectionCardList>
-                {upcomingSchedule.length > 1 && (
+                {upcomingSchedule.length > firstDayUpcomingSchedule.length && (
                     <MoreButtonWrapper>
                         <MoreButton
                             expanded={showAllUpcoming}
                             onClick={() => setShowAllUpcoming((prevState) => !prevState)}
-                            moreLabel={`Weitere Termine anzeigen (${upcomingSchedule.length - 1})`}
+                            moreLabel={`Weitere Termine anzeigen (${upcomingSchedule.length - firstDayUpcomingSchedule.length})`}
                         />
                     </MoreButtonWrapper>
                 )}
