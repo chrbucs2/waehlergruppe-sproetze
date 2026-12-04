@@ -1655,5 +1655,9 @@ export const news: NewsModel[] = [
             src: '/images/news/adventskerze.webp',
             alt: 'Weihnachtliche Kerze mit Tannenzweigen und Sternen',
         },
+        articleLink: {
+            text: 'Alle Termine des Lebendigen Adventskalenders in Sprötze',
+            href: 'https://www.kirche-sproetze.de/fileadmin/_processed_/8/8/csm_Lebendiger_Adventskalender_Plakat_neu_26_-_vierspaltig_f4087a9453.png',
+        }
     },
 ];
