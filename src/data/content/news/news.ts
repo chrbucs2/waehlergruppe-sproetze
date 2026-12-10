@@ -1643,9 +1643,6 @@ export const news: NewsModel[] = [
         title: 'Lebendiger Adventskalender: Der Ortsrat Sprötze lädt ein!',
         publishedAt: '2026-11-19',
         topicIds: ['ortsrat'],
-        badges: [
-            { type: 'pin', startDate: '2026-12-01', endDate: '2026-12-04' },
-        ],
         summary: [
             'Am **Freitag, 4. Dezember 2026 um 18:30 Uhr**, öffnet der **Ortsrat Sprötze** ein Türchen des **Lebendigen Adventskalenders**. Treffpunkt ist das **alte Feuerwehrhaus in Sprötze**.',
             'Gemeinsam möchte der Ortsrat einen gemütlichen Adventsabend verbringen, miteinander ins Gespräch kommen und die vorweihnachtliche Stimmung genießen. Eine schöne Gelegenheit, bekannte Gesichter wiederzusehen und neue Menschen aus unserem Dorf kennenzulernen.',
@@ -1659,5 +1656,40 @@ export const news: NewsModel[] = [
             text: 'Alle Termine des Lebendigen Adventskalenders in Sprötze',
             href: 'https://www.kirche-sproetze.de/fileadmin/_processed_/8/8/csm_Lebendiger_Adventskalender_Plakat_neu_26_-_vierspaltig_f4087a9453.png',
         }
+    },
+    {
+        id: 'neuer-defibrillator-feuerwehr-sproetze-2026',
+        slug: 'neuer-defibrillator-feuerwehr-sproetze-2026',
+        title: 'Mehr Sicherheit für Sprötze: Neuer Defibrillator bei der Feuerwehr',
+        publishedAt: '2026-12-10',
+        topicIds: ['infrastruktur', 'leben-im-dorf', 'soziales'],
+        summary: [
+            '**Ein weiterer Lebensretter für Sprötze!** Dank zahlreicher Spenden konnte die Ortsfeuerwehr Sprötze einen öffentlich zugänglichen **Defibrillator (AED)** am neuen **Feuerwehrhaus** installieren. Das Gerät ist rund um die Uhr erreichbar und kann im Notfall Leben retten.',
+            'Auch an anderen Stellen im Ort stehen bereits Defibrillatoren zur Verfügung. **Wir zeigen euch, wo ihr sie findet.**',
+        ],
+        introduction: [
+            'Dank der Unterstützung zahlreicher Spenderinnen und Spender steht **am neuen Feuerwehrhaus in Sprötze** jetzt ein **öffentlich zugänglicher Defibrillator (AED)** bereit. Das Gerät ist rund um die Uhr erreichbar und kann bei einem plötzlichen Herzstillstand entscheidend helfen.',
+            'Ein AED erkennt automatisch, ob ein Elektroschock notwendig ist, und führt Helfende Schritt für Schritt durch die Anwendung. Medizinische Vorkenntnisse sind dafür nicht erforderlich.',
+        ],
+        sections: [
+            {
+                title: 'Wo gibt es Defibrillatoren in Sprötze?',
+                paragraphs: [
+                    'Neben dem neuen Gerät sind zwei weitere Standorte in Sprötze bekannt:',
+                    { type: 'list', items: [
+                            '**Feuerwehr Sprötze:** Neues Feuerwehrhaus, Neue Brückenstraße 1 – rund um die Uhr zugänglich.',
+                            '**TSV Sprötze:** Königsstraße 25 – genauer Standort und Zugänglichkeit nicht ganz klar.',
+                            '**EDEKA Schreiber:** Niedersachsenstraße 19 – im Markt, während der Öffnungszeiten zugänglich.',
+                        ] },
+                    '**Wichtig im Notfall:** Ist eine Person bewusstlos und atmet nicht normal, sofort die **112 wählen und mit der Herzdruckmassage beginnen**. Ein AED kann zusätzlich helfen, ersetzt aber weder den Notruf noch die Wiederbelebung.',
+                ],
+            },
+            {
+                title: 'Ein großes Dankeschön!',
+                paragraphs: [
+                    'Ein herzliches Dankeschön an die **Feuerwehr Sprötze und alle Spenderinnen und Spender**, die diese wichtige Anschaffung ermöglicht haben!',
+                ],
+            },
+        ],
     },
 ];

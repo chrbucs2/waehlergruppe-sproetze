@@ -399,7 +399,7 @@ export const scheduleItems: ScheduleModel[] = [
         date: '2026-12-04',
         time: '16:00 Uhr',
         title: 'Doppelhaushalt 2027/2028, Investitionen und Abwassergebühren',
-        location: '',
+        location: 'Kantine, Rathaus Buchholz',
         summary: [
             'Der Finanzausschuss befasst sich mit dem **Doppelhaushalt 2027/2028** der Stadt Buchholz. Neben der **angespannten Haushaltslage** geht es um **zukünftige Investitionen**, die Finanzierung der Ortsräte und die geplante **Erhöhung der Abwassergebühren**. Die Haushaltsplanung bildet auch für Sprötze eine wichtige Grundlage für die Umsetzung zukünftiger Projekte.',
         ],
