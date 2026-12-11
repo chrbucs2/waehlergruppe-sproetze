@@ -1678,7 +1678,7 @@ export const news: NewsModel[] = [
                     'Neben dem neuen Gerät sind zwei weitere Standorte in Sprötze bekannt:',
                     { type: 'list', items: [
                             '**Feuerwehr Sprötze:** Neues Feuerwehrhaus, Neue Brückenstraße 1 – rund um die Uhr zugänglich.',
-                            '**TSV Sprötze:** Königsstraße 25 – genauer Standort und Zugänglichkeit nicht ganz klar.',
+                            '**TSV Sprötze:** Königsstraße 25 – Standort Terrasse Sporthaus - rund um die Uhr zugänglich.',
                             '**EDEKA Schreiber:** Niedersachsenstraße 19 – im Markt, während der Öffnungszeiten zugänglich.',
                         ] },
                     '**Wichtig im Notfall:** Ist eine Person bewusstlos und atmet nicht normal, sofort die **112 wählen und mit der Herzdruckmassage beginnen**. Ein AED kann zusätzlich helfen, ersetzt aber weder den Notruf noch die Wiederbelebung.',
