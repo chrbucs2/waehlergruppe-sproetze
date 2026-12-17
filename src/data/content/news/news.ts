@@ -1692,4 +1692,113 @@ export const news: NewsModel[] = [
             },
         ],
     },
+    {
+        id: 'neuer-seniorenbeirat-buchholz-2026',
+        slug: 'neuer-seniorenbeirat-buchholz-2026',
+        title: 'Neuer Seniorenbeirat gewählt – auch Sprötze ist vertreten',
+        publishedAt: '2026-12-14',
+        topicIds: ['soziales', 'leben-im-dorf'],
+        summary: [
+            '**Buchholz hat einen neuen Seniorenbeirat!** Bei der Briefwahl wurden acht Mitglieder für die kommenden fünf Jahre gewählt. Besonders erfreulich für unsere Ortschaft: **Sprötze erhält erstmals einen eigenen Sitz** im Seniorenbeirat, unabhängig von Trelde.',
+            'Der ehrenamtliche Beirat setzt sich für die Interessen älterer Menschen ein und berät Politik und Verwaltung beispielsweise zu Mobilität, Barrierefreiheit, Wohnen und gesellschaftlicher Teilhabe.',
+        ],
+        introduction: [
+            'Vom 20. November bis zum 4. Dezember 2026 konnten die wahlberechtigten Seniorinnen und Senioren in Buchholz ihre neue Interessenvertretung wählen. Am 14. Dezember wurden die Stimmen ausgezählt. Acht Mitglieder bilden künftig den Seniorenbeirat für die Wahlperiode 2026 bis 2031.',
+            'Mit der neuen Zusammensetzung erhalten die Ortschaften Sprötze und Trelde erstmals jeweils einen eigenen Sitz. Zuvor wurden beide Ortschaften gemeinsam vertreten.',
+        ],
+        sections: [
+            {
+                title: 'Was macht der Seniorenbeirat?',
+                paragraphs: [
+                    'Der Seniorenbeirat ist eine **ehrenamtliche, unabhängige und parteipolitisch neutrale Interessenvertretung für Menschen ab 60 Jahren**. Er setzt sich dafür ein, dass die Bedürfnisse älterer Menschen bei politischen Entscheidungen berücksichtigt werden.',
+                    'Zu seinen Themen gehören beispielsweise sichere Fußwege, Barrierefreiheit, Mobilität, altersgerechtes Wohnen sowie Begegnungs- und Freizeitangebote. Der Beirat kann Probleme aufzeigen, Vorschläge einbringen und Politik und Verwaltung beraten. Eigene Entscheidungen über städtische Projekte trifft er jedoch nicht.',
+                ],
+            },
+            {
+                title: 'Was bedeutet das für Sprötze?',
+                paragraphs: [
+                    'Mit einem eigenen Sitz im Seniorenbeirat können die Anliegen älterer Sprötzerinnen und Sprötzer künftig gezielter eingebracht werden. Ob fehlende Sitzgelegenheiten, schwierige Fußwege oder bessere Mobilitätsangebote – auch kleine Verbesserungen können den Alltag erleichtern.',
+                    '**Elke Tietge-Stephan** wurde für Sprötze in den Seniorenbeirat gewählt und wird unsere Ortschaft in der Wahlperiode 2026 bis 2031 vertreten. Wir gratulieren zur Wahl und wünschen dem gesamten Seniorenbeirat viel Erfolg bei seiner wichtigen ehrenamtlichen Arbeit.',
+                ],
+            },
+            {
+                title: 'Weiterführende Informationen',
+                paragraphs: [
+                    'Weitere Informationen zur Wahl und zur Arbeit des Seniorenbeirats finden Sie bei folgenden Quellen:',
+                    {
+                        type: 'link',
+                        text: 'Stadt Buchholz – Neuer Seniorenbeirat gewählt (15.12.2026)',
+                        href: 'https://www.buchholz.de/portal/meldungen/neuer-seniorenbeirat-gewaehlt-903007026-20101.html?rubrik=903000076',
+                        indent: true,
+                    },
+                    {
+                        type: 'link',
+                        text: 'Seniorenbeirat Buchholz – Offizielle Webseite',
+                        href: 'https://senioren-buchholz.de/',
+                        indent: true,
+                    },
+                    {
+                        type: 'link',
+                        text: 'Kreiszeitung Wochenblatt – 49 Kandidierende für den Seniorenbeirat',
+                        href: 'https://www.kreiszeitung-wochenblatt.de/buchholz/c-politik/fuer-den-seniorenbeirat-stellen-sich-49-kandidierende-zur-wahl_a427804',
+                        indent: true,
+                    },
+                ],
+            },
+        ],
+    },
+    {
+        id: 'abfallkalender-2027-gruenabfall-sproetze',
+        slug: 'abfallkalender-2027-gruenabfall-sproetze',
+        title: 'Abfallkalender 2027: Wichtige Änderung bei der Grünabfallannahme',
+        publishedAt: '2026-12-17',
+        highlight: true,
+        topicIds: ['abfallentsorgung', 'infrastruktur'],
+        summary: [
+            'Die neue Broschüre **„Tipps & Termine 2027“ der Abfallwirtschaft Landkreis Harburg** ist erschienen. Sie enthält Abfuhrtermine und wichtige Informationen zur Abfallentsorgung. Alle Termine sind auch im [Online-Abfallkalender des Landkreises](https://www.landkreis-harburg.de/bauen-umwelt/abfallwirtschaft/abfallkalender/) abrufbar.',
+            '**Wichtig für Sprötze:** Die Grünabfallannahme ist von Nenndorf zum **Heinz Husen Containerdienst am Trelder Berg** umgezogen.',
+        ],
+        introduction: [
+            'Die Abfallwirtschaft Landkreis Harburg hat ihre neue Informationsbroschüre **„Tipps & Termine 2027“** veröffentlicht. Die Verteilung an rund 120.000 Haushalte war für den 12. Dezember 2026 vorgesehen. Neben Informationen zur Mülltrennung und Abfallentsorgung enthält die Broschüre die **wichtigsten Abfuhrtermine**.',
+        ],
+        sections: [
+            {
+                title: 'Neue Annahmestelle für Grünabfälle',
+                paragraphs: [
+                    'Grünabfälle können bei **Heinz Husen Containerdienst, Ritscherstraße 10, im Gewerbegebiet Trelder Berg** abgegeben werden.',
+                    '**Achtung:** Die bisherige Entsorgungsanlage in **Nenndorf nimmt keine Grünabfälle mehr an!** In der neuen gedruckten Broschüre „Tipps & Termine 2027“ ist Nenndorf irrtümlich weiterhin als Annahmestelle aufgeführt.',
+                    'Die **vierwöchentliche Straßensammlung für Grünabfälle** bleibt unverändert bestehen.',
+                ],
+            },
+            {
+                title: 'Abfallkalender 2027 online abrufen',
+                paragraphs: [
+                    'Wer seine Abfuhrtermine nachschauen möchte, kann dafür bequem den **[Online-Abfallkalender des Landkreises Harburg](https://www.landkreis-harburg.de/bauen-umwelt/abfallwirtschaft/abfallkalender/)** nutzen. Dort sind die aktuellen Termine für die verschiedenen Abfallarten abrufbar. So lässt sich schnell nachsehen, wann die nächste Abholung ansteht.',
+                ],
+            },{
+                title: 'Weiterführende Informationen',
+                paragraphs: [
+                    'Weitere Informationen zum Abfallkalender 2027, zur Grünabfallannahme und zur Abfallentsorgung im Landkreis Harburg finden Sie bei folgenden Quellen:',
+                    {
+                        type: 'link',
+                        text: 'Abfallwirtschaft Landkreis Harburg – Offizielle Webseite',
+                        href: 'https://www.abfallwirtschaft.landkreis-harburg.de/',
+                        indent: true,
+                    },
+                    {
+                        type: 'link',
+                        text: 'Landkreis Harburg – Online-Abfallkalender 2027',
+                        href: 'https://www.landkreis-harburg.de/bauen-umwelt/abfallwirtschaft/abfallkalender/',
+                        indent: true,
+                    },
+                    {
+                        type: 'link',
+                        text: 'buchholz-aktuell – Tipps und Termine 2027 (03.12.2026)',
+                        href: 'https://buchholz-aktuell.de/buchholz/tipps-und-termine-2027-neue-infobroschuere-zur-abfallentsorgung-im-landkreis-harburg-21896/',
+                        indent: true,
+                    },
+                ],
+            },
+        ],
+    },
 ];

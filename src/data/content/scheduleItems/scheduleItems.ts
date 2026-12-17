@@ -401,35 +401,35 @@ export const scheduleItems: ScheduleModel[] = [
         title: 'Doppelhaushalt 2027/2028, Investitionen und Abwassergebühren',
         location: 'Kantine, Rathaus Buchholz',
         summary: [
-            'Der Finanzausschuss befasst sich mit dem **Doppelhaushalt 2027/2028** der Stadt Buchholz. Neben der **angespannten Haushaltslage** geht es um **zukünftige Investitionen**, die Finanzierung der Ortsräte und die geplante **Erhöhung der Abwassergebühren**. Die Haushaltsplanung bildet auch für Sprötze eine wichtige Grundlage für die Umsetzung zukünftiger Projekte.',
+            'Der Finanzausschuss befasste sich mit dem **Doppelhaushalt 2027/2028** der Stadt Buchholz. Neben der **angespannten Haushaltslage** ging es um **zukünftige Investitionen**, die Finanzierung der Ortsräte und die geplante **Erhöhung der Abwassergebühren**. Die Haushaltsplanung bildet auch für Sprötze eine wichtige Grundlage für die Umsetzung zukünftiger Projekte.',
         ],
         introduction: [
-            'Der Ausschuss für Wirtschaft, Finanzen, Verwaltung und Digitalisierung befasst sich ausführlich mit dem Entwurf des **Doppelhaushaltes für die Jahre 2027 und 2028** sowie der mittelfristigen Finanzplanung bis 2031.',
+            'Der Ausschuss für Wirtschaft, Finanzen, Verwaltung und Digitalisierung befasste sich am 4. Dezember mit dem Entwurf des **Doppelhaushaltes für die Jahre 2027 und 2028** sowie der mittelfristigen Finanzplanung bis 2031. Der öffentliche Teil der Sitzung dauerte mehr als fünf Stunden.',
             'Auch für Sprötze ist die Haushaltsplanung von Bedeutung. Sie beeinflusst die finanziellen Möglichkeiten für Investitionen in Schulen, Kindertagesstätten, Feuerwehren, Straßen und weitere örtliche Infrastruktur sowie den finanziellen Handlungsspielraum des Ortsrates.',
-            'Darüber hinaus stehen die Neukalkulation der Schmutz- und Oberflächenwassergebühren sowie weitere finanzielle Themen auf der Tagesordnung.',
+            'Darüber hinaus standen die Neukalkulation der Schmutz- und Oberflächenwassergebühren sowie weitere finanzielle Themen auf der Tagesordnung.',
         ],
         sections: [
             {
                 title: 'Doppelhaushalt 2027/2028: Angespannte Finanzlage',
                 paragraphs: [
-                    'Trotz einer positiven Entwicklung der Steuereinnahmen und bereits eingeleiteter Einsparmaßnahmen kann die Stadt Buchholz nach dem vorliegenden Haushaltsentwurf in den kommenden Jahren keinen ausgeglichenen Ergebnishaushalt erreichen.',
+                    'Trotz einer positiven Entwicklung der Steuereinnahmen und bereits eingeleiteter Einsparmaßnahmen kann die Stadt Buchholz nach dem vorgestellten Haushaltsentwurf in den kommenden Jahren keinen ausgeglichenen Ergebnishaushalt erreichen.',
                     {
                         type: 'list',
                         items: [
                             '**2027:** Geplanter **Jahresfehlbetrag von rund 1,6 Millionen Euro**.',
                             '**2028:** Geplanter **Jahresfehlbetrag von rund 2,4 Millionen Euro**.',
-                            '**2027 und 2028:** **Nettoneuverschuldung **von insgesamt rund **26,9 Millionen Euro**.',
+                            '**2027 und 2028:** **Nettoneuverschuldung** von insgesamt rund **26,9 Millionen Euro**.',
                             '**Ende 2031:** Voraussichtliche **Gesamtverschuldung** von rund **103,5 Millionen Euro**.',
                         ],
                     },
                     'Zusätzlich wird die **Schlüsselzuweisung des Landes für 2027** nach neueren Berechnungen voraussichtlich rund **1,5 Millionen Euro geringer** ausfallen als ursprünglich im Haushaltsentwurf angenommen.',
-                    'Die Verwaltung empfiehlt daher, die bestehenden Maßnahmen zur Haushaltskonsolidierung weiterzuverfolgen und zusätzliche Einsparmöglichkeiten zu prüfen.',
+                    'Die Verwaltung empfahl daher in ihrer Vorlage, die bestehenden Maßnahmen zur Haushaltskonsolidierung weiterzuverfolgen und zusätzliche Einsparmöglichkeiten zu prüfen.',
                 ],
             },
             {
                 title: 'Finanzierung der Ortsräte und Handlungsspielraum für Sprötze',
                 paragraphs: [
-                    'Für die fünf Ortschaften der Stadt Buchholz sind im Haushaltsentwurf für 2027 und 2028 jeweils insgesamt **243.900 Euro an Zuweisungen für die Ortsräte** vorgesehen.',
+                    'Für die fünf Ortschaften der Stadt Buchholz sind im vorgestellten Haushaltsentwurf für 2027 und 2028 jeweils insgesamt **243.900 Euro an Zuweisungen für die Ortsräte** vorgesehen.',
                     'Die Verteilung der Mittel richtet sich nach der Einwohnerzahl der jeweiligen Ortschaft. Für die ersten 1.000 Einwohner erhält jede Ortschaft 20.000 Euro, für jeden weiteren Einwohner zusätzlich 10 Euro. Diese Mittel bilden eine wichtige finanzielle Grundlage für die eigenständige Arbeit der Ortsräte und die Umsetzung von Maßnahmen im jeweiligen Ort.',
                     'Für Sprötze gibt es im Rahmen der Haushaltsberatungen eine [eigene Vorlage zum Teilhaushalt der Ortschaft](https://www.buchholz.de/allris/vo020?VOLFDNR=1013346&refresh=false). Die Ortsräte sind bei den Beratungen zum städtischen Haushalt rechtzeitig anzuhören.',
                 ],
@@ -437,8 +437,8 @@ export const scheduleItems: ScheduleModel[] = [
             {
                 title: 'Bundesmittel für Infrastruktur: Chancen für Sprötze',
                 paragraphs: [
-                    '**Aus dem Sondervermögen des Bundes** für Infrastruktur und Klimaneutralität **erhält die Stadt Buchholz** ein Budget von insgesamt rund **10,38 Millionen Euro**, das in der Haushaltsplanung für die Jahre 2027 bis 2031 berücksichtigt wird. Für 2027 sind daraus 2 Millionen Euro und für 2028 weitere 2,5 Millionen Euro eingeplant. Die Mittel wurden zunächst zentral im Haushalt berücksichtigt und können später konkreten Investitionsprojekten zugeordnet werden.',
-                    'Als mögliche **Einsatzbereiche** nennt die Verwaltung unter anderem:',
+                    '**Aus dem Sondervermögen des Bundes** für Infrastruktur und Klimaneutralität **erhält die Stadt Buchholz** ein Budget von insgesamt rund **10,38 Millionen Euro**, das im vorgestellten Haushaltsentwurf für die Jahre 2027 bis 2031 berücksichtigt wurde. Für 2027 sind daraus 2 Millionen Euro und für 2028 weitere 2,5 Millionen Euro eingeplant. Die Mittel wurden zunächst zentral im Haushalt berücksichtigt und können später konkreten Investitionsprojekten zugeordnet werden.',
+                    'Als mögliche **Einsatzbereiche** nannte die Verwaltung in ihren Haushaltsunterlagen unter anderem:',
                     {
                         type: 'list',
                         items: [
@@ -454,39 +454,40 @@ export const scheduleItems: ScheduleModel[] = [
             {
                 title: 'Schmutzwassergebühren sollen steigen',
                 paragraphs: [
-                    'Die Verwaltung schlägt vor, die **Gebühr für die zentrale Schmutzwasserbeseitigung ab 2027 von derzeit 2,57 Euro auf 2,66 Euro je Kubikmeter zu erhöhen**. Dies entspricht einer Steigerung von rund 3,5 Prozent.',
+                    'Der Ausschuss befasste sich mit dem Vorschlag der Verwaltung, die **Gebühr für die zentrale Schmutzwasserbeseitigung ab 2027 von 2,57 Euro auf 2,66 Euro je Kubikmeter zu erhöhen**. Dies entspricht einer Steigerung von rund 3,5 Prozent.',
                     'Hintergrund sind insbesondere steigende Kosten für die Unterhaltung und Sanierung des Kanalnetzes sowie höhere Zahlungen an das Kreisklärwerk des Landkreises Harburg. Eine Kostenüberdeckung aus dem Jahr 2025 in Höhe von rund 120.000 Euro soll vollständig berücksichtigt werden, um den Gebührenanstieg abzumildern.',
                     'Für einen Haushalt mit einem jährlichen Schmutzwasseraufkommen von 150 Kubikmetern würde die vorgeschlagene Anpassung Mehrkosten von 13,50 Euro pro Jahr bedeuten.',
                 ],
             },
             {
-                title: 'Oberflächenwassergebühren bleiben weitgehend stabil',
+                title: 'Oberflächenwassergebühren sollen weitgehend stabil bleiben',
                 paragraphs: [
-                    'Auch die **Gebühren für die Ableitung von Niederschlagswasser** sollen neu festgesetzt werden. Vorgesehen ist eine geringfügige **Erhöhung von 7,47 Euro auf 7,49 Euro je 10 Quadratmeter gebührenpflichtiger Fläche**.',
-                    'Die Verwaltung plant höhere Ausgaben für die Unterhaltung des Regenwassernetzes, die Sanierung und Reinigung von Kanälen sowie die Unterhaltung von Entwässerungsgräben, Mulden und Regenrückhaltebecken.',
+                    'Auch die Neufestsetzung der **Gebühren für die Ableitung von Niederschlagswasser** stand auf der Tagesordnung. Die Verwaltung schlug eine geringfügige **Erhöhung von 7,47 Euro auf 7,49 Euro je 10 Quadratmeter gebührenpflichtiger Fläche** vor.',
+                    'Die Verwaltung plante in ihrer Gebührenkalkulation höhere Ausgaben für die Unterhaltung des Regenwassernetzes, die Sanierung und Reinigung von Kanälen sowie die Unterhaltung von Entwässerungsgräben, Mulden und Regenrückhaltebecken ein.',
                     'Durch die anteilige Verrechnung einer Kostenüberdeckung aus dem Jahr 2025 soll die Gebühr weitgehend stabil gehalten werden.',
                 ],
             },
             {
                 title: 'Schulen, Kitas, Verkehr und Ortsentwicklung',
                 paragraphs: [
-                    'Im Rahmen der Haushaltsvorstellung werden auch die Planungen der einzelnen Fachbereiche der Stadtverwaltung vorgestellt. Für Sprötze sind dabei insbesondere die Bereiche **Kinder und Bildung, Verkehr, Feuerwehr, Stadtentwicklung und Kommunalbetrieb** von Interesse.',
+                    'Im Rahmen der Haushaltsvorstellung standen auch die Planungen der einzelnen Fachbereiche der Stadtverwaltung auf der Tagesordnung. Für Sprötze sind dabei insbesondere die Bereiche **Kinder und Bildung, Verkehr, Feuerwehr, Stadtentwicklung und Kommunalbetrieb** von Interesse.',
                     'Die jeweiligen Teilhaushalte bilden die finanzielle Grundlage für die Unterhaltung bestehender Einrichtungen und die Umsetzung zukünftiger Investitionen. Konkrete Aussagen zu einzelnen Sprötzer Projekten lassen sich aus den bislang vorliegenden Unterlagen noch nicht abschließend ableiten.',
                 ],
             },
             {
                 title: 'Weitere Themen',
                 paragraphs: [
-                    '**Förderung kleiner und mittlerer Unternehmen:** Die Stadt möchte das gemeinsam mit dem Landkreis Harburg getragene Förderprogramm mit jährlich 20.000 Euro fortsetzen. Neben Gründungs- und Wachstumsvorhaben sollen insbesondere Digitalisierung, betriebliche Transformation und Unternehmenssicherung unterstützt werden.',
-                    '**Heide-Shuttle und Regionalpark Rosengarten:** Für das Regionalmanagement und die Beteiligung am Betrieb des Heide-Shuttles (Ring 3) sind für 2027 insgesamt 50.000 Euro und für 2028 insgesamt 52.000 Euro eingeplant.',
-                    '**EMPORE Buchholz:** Der Ausschuss befasst sich mit dem Jahresabschluss der städtischen Veranstaltungsgesellschaft. Der Jahresfehlbetrag für das Geschäftsjahr 2025/2026 liegt bei rund 636.000 Euro und damit unter dem ursprünglich eingeplanten Verlust von 665.000 Euro.',
+                    '**Förderung kleiner und mittlerer Unternehmen:** Im Haushaltsentwurf war vorgesehen, das gemeinsam mit dem Landkreis Harburg getragene Förderprogramm mit jährlich 20.000 Euro fortzusetzen. Neben Gründungs- und Wachstumsvorhaben sollen insbesondere Digitalisierung, betriebliche Transformation und Unternehmenssicherung unterstützt werden.',
+                    '**Heide-Shuttle und Regionalpark Rosengarten:** Für das Regionalmanagement und die Beteiligung am Betrieb des Heide-Shuttles (Ring 3) wurden für 2027 insgesamt 50.000 Euro und für 2028 insgesamt 52.000 Euro eingeplant.',
+                    '**EMPORE Buchholz:** Der Ausschuss befasste sich mit dem Jahresabschluss der städtischen Veranstaltungsgesellschaft. Der Jahresfehlbetrag für das Geschäftsjahr 2025/2026 lag bei rund 636.000 Euro und damit unter dem ursprünglich eingeplanten Verlust von 665.000 Euro.',
                 ],
             },
             {
                 title: 'Öffentliche Beteiligung und weiteres Verfahren',
                 paragraphs: [
-                    'Im Rahmen der öffentlichen Sitzung sind **Einwohnerfragestunden** vorgesehen. Interessierte Bürgerinnen und Bürger können sich damit auch zu haushaltsrelevanten Themen und Anliegen aus Sprötze äußern.',
-                    'Die Vorstellung des Doppelhaushaltes dient zunächst der Information des Ausschusses und bildet die Grundlage für die weiteren politischen Haushaltsberatungen. Auch die vorgeschlagenen Änderungen der Abwassergebühren werden zunächst vorberaten. Die abschließenden Entscheidungen erfolgen durch den Rat der Stadt Buchholz.',
+                    'Im Rahmen der öffentlichen Sitzung waren **Einwohnerfragestunden** vorgesehen, in denen Bürgerinnen und Bürger auch haushaltsrelevante Themen und Anliegen aus Sprötze ansprechen konnten.',
+                    'Die Vorstellung des Doppelhaushaltes diente zunächst der Information des Ausschusses und bildete die Grundlage für die weiteren politischen Haushaltsberatungen. Die vorgeschlagenen Änderungen der Abwassergebühren standen zur Vorberatung auf der Tagesordnung. Die abschließende Entscheidung über den Haushalt und die Gebühren obliegt dem Rat der Stadt Buchholz.',
+                    'Ausführliche Beratungsergebnisse und Abstimmungsergebnisse des Ausschusses gehen aus den bislang vorliegenden Sitzungsunterlagen noch nicht hervor.',
                 ],
             },
         ],
