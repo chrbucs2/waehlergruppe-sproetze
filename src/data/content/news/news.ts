@@ -1818,8 +1818,8 @@ export const news: NewsModel[] = [
         publishedAt: '2026-12-16',
         summary: [
             'Die Stadt Buchholz plant **bis 2031 Investitionen von rund 123 Millionen Euro**. Gleichzeitig soll die Verschuldung aus Investitionskrediten auf über 103 Millionen Euro steigen.',
-            'Auch für Sprötze enthält der Haushaltsentwurf wichtige Vorhaben: **rund 12 Millionen Euro für den Umbau und die Erweiterung der Grundschule**, 500.000 Euro für ein neues Regenwasserbecken, einen neuen Mannschaftstransportwagen für die Feuerwehr, einen neuen Spielplatz an der Niedersachsenstraße sowie Investitionen auf dem Friedhof.',
-            'Wir haben die Haushaltsunterlagen ausgewertet und geben einen Überblick über die finanzielle Entwicklung der Stadt, die geplanten Investitionen in Sprötze und die Haushaltsmittel, die dem Ortsrat zur Verfügung stehen. Die Planungen können sich im weiteren Beratungsverfahren noch ändern.',
+            'Auch für Sprötze enthält der Haushaltsentwurf wichtige Vorhaben: der **Umbau und die Erweiterung der Grundschule**, ein neues **Regenwasserbecken**, einen neuen **Mannschaftstransportwagen für die Feuerwehr**, einen neuen **Spielplatz an der Niedersachsenstraße** sowie Investitionen auf dem **Friedhof**.',
+            'Wir haben die Haushaltsunterlagen ausgewertet und geben einen Überblick über die finanzielle Entwicklung der Stadt, die geplanten Investitionen in Sprötze und die Haushaltsmittel, die dem Ortsrat zur Verfügung stehen.',
         ],
         articleLink: {
             slug: 'buchholz-doppelhaushalt-2027-2028',
