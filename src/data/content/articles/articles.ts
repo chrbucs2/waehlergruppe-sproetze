@@ -763,11 +763,11 @@ export const articles: ArticleModel[] = [
                     {
                         type: 'list',
                         items: [
-                            '**2027:** 1,6 Millionen Euro Fehlbetrag',
-                            '**2028:** 2,4 Millionen Euro Fehlbetrag',
-                            '**2029:** 1,9 Millionen Euro Fehlbetrag',
-                            '**2030:** 2,4 Millionen Euro Fehlbetrag',
-                            '**2031:** 2,7 Millionen Euro Fehlbetrag',
+                            '2027: 1,6 Millionen Euro Fehlbetrag',
+                            '2028: 2,4 Millionen Euro Fehlbetrag',
+                            '2029: 1,9 Millionen Euro Fehlbetrag',
+                            '2030: 2,4 Millionen Euro Fehlbetrag',
+                            '2031: 2,7 Millionen Euro Fehlbetrag',
                         ],
                     },
                     'Insgesamt ergibt sich ein geplanter **Fehlbetrag von rund 11 Millionen Euro innerhalb von fünf Jahren**.',
@@ -800,17 +800,16 @@ export const articles: ArticleModel[] = [
                     'Die größten laufenden Kostenblöcke sind die Kreisumlage, das Personal der Stadt sowie die Finanzierung der Kinderbetreuung.',
                     { type: 'subheading', text: 'Kreisumlage' },
                     'Über die Kreisumlage finanziert Buchholz einen Teil der Aufgaben des Landkreises Harburg. Der reguläre Hebesatz beträgt inzwischen 53,5 Prozent. Für 2026 wurde er aufgrund der verbesserten Haushaltslage des Landkreises einmalig um drei Prozentpunkte reduziert.',
-                    'Für 2027 rechnet die Stadt einschließlich einer Rückstellung aus dem Vorjahr mit einer tatsächlich zu leistenden Kreisumlage von rund **40,3 Millionen Euro**. Im Jahr 2019 waren es noch rund 24,4 Millionen Euro.',
+                    'Für **2027** rechnet die Stadt einschließlich einer Rückstellung aus dem Vorjahr mit einer tatsächlich zu leistenden **Kreisumlage von rund 40,3 Millionen Euro**. Im Jahr 2019 waren es noch rund 24,4 Millionen Euro.',
                     { type: 'subheading', text: 'Personal und Kinderbetreuung' },
-                    'Die zahlungswirksamen Personalaufwendungen steigen von rund 27,2 Millionen Euro im Haushaltsansatz 2026 auf rund **30 Millionen Euro im Jahr 2027**.',
-                    'Gründe hierfür sind neben Tarifsteigerungen insbesondere die Übernahme der Kita Zipfelmützen in städtische Trägerschaft, zusätzliche Betreuungskräfte in Kindertagesstätten sowie neue Stellen unter anderem für den Kommunalen Ordnungsdienst und das Innenstadtmanagement.',
-                    'Für die Finanzierung der Kindertagesstätten in freier Trägerschaft sind zusätzlich 13,7 Millionen Euro im Jahr 2027 und 14 Millionen Euro im Jahr 2028 vorgesehen.',
+                    'Die zahlungswirksamen Personalaufwendungen steigen von rund 27,2 Millionen Euro im Haushaltsansatz 2026 auf rund **30 Millionen Euro im Jahr 2027**. Gründe hierfür sind neben Tarifsteigerungen insbesondere die Übernahme der Kita Zipfelmützen in städtische Trägerschaft, zusätzliche Betreuungskräfte in Kindertagesstätten sowie neue Stellen unter anderem für den Kommunalen Ordnungsdienst und das Innenstadtmanagement.',
+                    'Für die **Finanzierung der Kindertagesstätten** in freier Trägerschaft sind **zusätzlich 13,7 Millionen Euro im Jahr 2027** und 14 Millionen Euro im Jahr 2028 vorgesehen.',
                 ],
             },
             {
-                title: '123 Millionen Euro für Investitionen',
+                title: 'Investitionen',
                 paragraphs: [
-                    'Für die beiden Haushaltsjahre 2027 und 2028 sind Investitionen von insgesamt rund **49,1 Millionen Euro** vorgesehen. Bis 2031 steigt das geplante Investitionsvolumen auf insgesamt 123,4 Millionen Euro.',
+                    'Für die beiden Haushaltsjahre **2027 und 2028** sind **Investitionen von insgesamt rund 49,1 Millionen Euro** vorgesehen. **Bis 2031 steigt das geplante Investitionsvolumen auf insgesamt 123,4 Millionen Euro.**.',
                     'Die größten Investitionsbereiche im Zeitraum 2027 bis 2031 sind:',
                     {
                         type: 'list',
@@ -824,14 +823,13 @@ export const articles: ArticleModel[] = [
                         ],
                     },
                     'Zu den größeren Einzelvorhaben gehören der Neubau der Wiesenschule mit rund 17,7 Millionen Euro, der Umbau und die Erweiterung der Grundschule Sprötze mit rund 12 Millionen Euro, der Erwerb der neuen Kita am Sprötzer Weg mit 7,7 Millionen Euro sowie der Neubau des Feuerwehrgerätehauses Holm-Seppensen mit rund 6,6 Millionen Euro einschließlich bereits bereitgestellter Mittel.',
-                    'Die Kita am Sprötzer Weg befindet sich in der Buchholzer Kernstadt und ist nicht mit der Kita Kinderzauber in Sprötze zu verwechseln.',
-                    'Aus dem Sondervermögen des Bundes für Infrastruktur und Klimaneutralität stehen Buchholz insgesamt rund **10,4 Millionen Euro** zur Verfügung. Diese Mittel sind zunächst zentral eingeplant und können später konkreten Infrastrukturmaßnahmen zugeordnet werden.',
+                    'Aus dem **Sondervermögen des Bundes für Infrastruktur und Klimaneutralität** stehen Buchholz insgesamt **rund 10,4 Millionen Euro** zur Verfügung. Diese Mittel sind zunächst zentral eingeplant und können später konkreten Infrastrukturmaßnahmen zugeordnet werden.',
                 ],
             },
             {
                 title: 'Wie entwickeln sich die Schulden?',
                 paragraphs: [
-                    'Ein großer Teil der geplanten Investitionen muss über neue Kredite finanziert werden. Insgesamt rechnet die Stadt bis 2031 mit einer Nettoneuverschuldung von rund **66,2 Millionen Euro**.',
+                    'Ein großer Teil der geplanten Investitionen muss über neue Kredite finanziert werden. Insgesamt rechnet die Stadt **bis 2031** mit einer **Nettoneuverschuldung von rund 66,2 Millionen Euro**.',
                     'Der geplante Schuldenstand aus Investitionskrediten entwickelt sich wie folgt:',
                     {
                         type: 'list',
@@ -845,8 +843,7 @@ export const articles: ArticleModel[] = [
                             '**Ende 2031:** 103,4 Millionen Euro',
                         ],
                     },
-                    'Weitere Verbindlichkeiten, beispielsweise Konzernkredite, sind in diesen Zahlen nicht enthalten.',
-                    'Auch die jährlichen Aufwendungen für Zinsen und ähnliche Finanzierungskosten steigen deutlich: von rund 653.000 Euro im Haushaltsansatz 2026 auf rund **3,45 Millionen Euro im Jahr 2031**.',
+                    'Auch die jährlichen **Aufwendungen für Zinsen** und ähnliche Finanzierungskosten steigen deutlich: von rund **653.000 Euro im Haushaltsansatz 2026** auf rund **3,45 Millionen Euro im Jahr 2031**.',
                     'Die Verwaltung weist darauf hin, dass der freie finanzielle Spielraum damit nahezu ausgeschöpft ist. Im Rahmen der Haushaltsberatungen soll daher auch geprüft werden, ob alle vorgesehenen Baumaßnahmen und Angebotserweiterungen tatsächlich im geplanten Zeitraum umgesetzt werden können.',
                 ],
             },
@@ -854,7 +851,7 @@ export const articles: ArticleModel[] = [
                 title: 'Was bedeutet der Haushalt für Steuern und Gebühren?',
                 paragraphs: [
                     { type: 'subheading', text: 'Grundsteuer und Gewerbesteuer' },
-                    'Bereits im Rahmen des Nachtragshaushaltes 2026 wurden die Hebesätze angepasst. Für 2027 und 2028 sieht der Haushaltsentwurf unveränderte Hebesätze vor:',
+                    'Bereits im Rahmen des Nachtragshaushaltes 2026 wurden die Hebesätze angepasst. **Für 2027 und 2028 sieht der Haushaltsentwurf unveränderte Hebesätze** vor:',
                     {
                         type: 'list',
                         items: [
@@ -864,24 +861,18 @@ export const articles: ArticleModel[] = [
                         ],
                     },
                     { type: 'subheading', text: 'Schmutz- und Regenwassergebühren' },
-                    'Für 2027 wurde eine Erhöhung der Schmutzwassergebühr von 2,57 Euro auf **2,66 Euro je Kubikmeter** vorgeschlagen. Bei einem jährlichen Verbrauch von 150 Kubikmetern würde dies Mehrkosten von 13,50 Euro bedeuten.',
-                    'Die Gebühr für die Oberflächenwasserbeseitigung soll von 7,47 Euro auf 7,49 Euro je Berechnungseinheit steigen.',
+                    'Für 2027 wurde eine Erhöhung der **Schmutzwassergebühr** von 2,57 Euro auf **2,66 Euro je Kubikmeter** vorgeschlagen. Bei einem jährlichen Verbrauch von 150 Kubikmetern würde dies Mehrkosten von 13,50 Euro bedeuten. Die **Gebühr für die Oberflächenwasserbeseitigung** soll von 7,47 Euro auf **7,49 Euro** je Berechnungseinheit steigen.',
                     'Hintergrund sind unter anderem gestiegene Kosten für die Reinigung, Reparatur und Unterhaltung der Kanalnetze sowie der Regenwasserbecken. Die Gebührenänderungen bedürfen einer gesonderten Beschlussfassung.',
                 ],
             },
             {
                 title: 'Was bedeutet der Haushalt konkret für Sprötze?',
                 paragraphs: [
-                    'Für Sprötze ist zwischen dem **eigenen Teilhaushalt der Ortschaft** und den Investitionen der Stadt Buchholz in Einrichtungen und Infrastruktur innerhalb unserer Ortschaft zu unterscheiden.',
+                    'Für Sprötze ist zwischen dem eigenen Teilhaushalt der Ortschaft und den Investitionen der Stadt Buchholz in Einrichtungen und Infrastruktur innerhalb unserer Ortschaft zu unterscheiden.',
                     'Größere Maßnahmen an der Grundschule, der Kita, der Feuerwehr, dem Friedhof oder der Kanalisation werden über die jeweiligen Fachbereiche der Stadt finanziert und erscheinen daher nicht im eigenen Budget des Ortsrates.',
-                    'Der neue Haushaltsentwurf enthält mehrere konkrete Vorhaben für Sprötze, die teilweise deutlich über die bisherige Investitionsplanung hinausgehen.',
-                ],
-            },
-            {
-                title: 'Grundschule Sprötze: Rund 12 Millionen Euro für Umbau und Erweiterung',
-                paragraphs: [
+                    {type: "subheading", text: "Umbau und Erweiterung der Grundschule Sprötze"},
                     'Das mit Abstand größte Investitionsvorhaben in unserer Ortschaft ist der **Umbau und die Erweiterung der Grundschule Sprötze** im Zusammenhang mit der Umsetzung des Rechtsanspruchs auf Ganztagsbetreuung.',
-                    'Während im bisherigen Doppelhaushalt 2025/2026 noch ein Investitionsvolumen von rund 4,5 Millionen Euro vorgesehen war, geht der neue Haushaltsentwurf von rund **12 Millionen Euro** aus. Das entspricht mehr als dem Zweieinhalbfachen der bisherigen Planung.',
+                    'Während im bisherigen Doppelhaushalt 2025/2026 noch ein **Investitionsvolumen** von rund 4,5 Millionen Euro vorgesehen war, geht der neue Haushaltsentwurf **von rund 12 Millionen Euro** aus. Das entspricht mehr als dem Zweieinhalbfachen der bisherigen Planung.',
                     'Die Investitionsmittel verteilen sich laut Vorbericht wie folgt:',
                     {
                         type: 'list',
@@ -894,25 +885,11 @@ export const articles: ArticleModel[] = [
                     },
                     'In den für 2029 vorgesehenen Mitteln sind 200.000 Euro für die Ausstattung enthalten. Zur Gegenfinanzierung rechnet die Stadt mit Zuschüssen der Kreisschulbaukasse von insgesamt **1,885 Millionen Euro** in den Jahren 2029 und 2030.',
                     'Die Ausschreibungen für die Erweiterung sollen 2027 vorbereitet und durchgeführt werden. Als Ziel nennt die Verwaltung eine **Bezugsfertigkeit ab 2029**.',
-                    'Der Rechtsanspruch auf Ganztagsbetreuung wird bereits seit dem Schuljahr 2026/2027 schrittweise eingeführt. Daher ist auch die Organisation der Betreuung während der Übergangszeit von Bedeutung.',
-                    'Aus den Haushaltsunterlagen geht nicht abschließend hervor, in welchem Umfang die höheren Kosten auf eine veränderte Planung, zusätzliche Anforderungen oder gestiegene Baukosten zurückzuführen sind.',
-                    'Unabhängig von der Erweiterung ist im Bereich der Gebäudeunterhaltung außerdem eine Akustikdecke im Treppenhaus des bestehenden Anbaus der Grundschule vorgesehen.',
-                ],
-            },
-            {
-                title: 'Kita Kinderzauber: Erweiterung und Ausstattung',
-                paragraphs: [
-                    'Für die Erweiterung der Kita Kinderzauber in Sprötze einschließlich der Heizungsanlage weist die Investitionsübersicht weiterhin ein Gesamtvolumen von **710.000 Euro** aus.',
-                    'Davon waren 610.000 Euro bereits vor dem Haushaltsjahr 2026 bereitgestellt worden. Weitere 100.000 Euro waren für 2026 vorgesehen.',
-                    'Für die Jahre 2027 und 2028 sind keine weiteren Investitionsmittel für diese Erweiterungsmaßnahme eingeplant.',
-                    'Neu vorgesehen sind jedoch **16.000 Euro im Jahr 2027** für die Anschaffung einer Waschmaschine, eines Trockners und eines Geschirrspülers.',
-                ],
-            },
-            {
-                title: 'Feuerwehr Sprötze: Neues Fahrzeug und zusätzliche Ausstattung',
-                paragraphs: [
+                    {type: "subheading", text: "Kita Kinderzauber: Erweiterung und Ausstattung"},
+                    'Für die **Erweiterung der Kita Kinderzauber** in Sprötze einschließlich der Heizungsanlage weist die Investitionsübersicht ein Gesamtvolumen von **710.000 Euro** aus. Davon waren 610.000 Euro bereits vor dem Haushaltsjahr 2026 bereitgestellt worden. Weitere 100.000 Euro waren für 2026 vorgesehen.',
+                    'Für die Jahre 2027 und 2028 sind keine weiteren Investitionsmittel für diese Erweiterungsmaßnahme eingeplant. Neu vorgesehen sind jedoch **16.000 Euro im Jahr 2027** für die Anschaffung einer Waschmaschine, eines Trockners und eines Geschirrspülers.',
+                    {type: "subheading", text: "Neues Fahrzeug und zusätzliche Ausstattung für die Feuerwehr Sprötze"},
                     'Für die Freiwillige Feuerwehr Sprötze ist im Jahr 2028 die Anschaffung eines neuen **Mannschaftstransportwagens (MTW) für 115.000 Euro** vorgesehen. Im bisherigen Fahrzeugbeschaffungskonzept waren hierfür noch 100.000 Euro eingeplant.',
-                    'Bereits 2027 soll die haushaltsrechtliche Voraussetzung geschaffen werden, um entsprechende Aufträge für das Folgejahr vergeben zu können.',
                     'Darüber hinaus sieht der Haushaltsentwurf weitere Mittel für die Ausstattung und den laufenden Betrieb der Sprötzer Feuerwehr vor:',
                     {
                         type: 'list',
@@ -924,51 +901,19 @@ export const articles: ArticleModel[] = [
                         ],
                     },
                     'Die Mittel dienen unter anderem der Ersatzbeschaffung verschlissener Ausrüstung und Dienstkleidung sowie der Deckung gestiegener Wartungs-, Versicherungs- und Kraftstoffkosten.',
-                    'Die Feuerwehr Sprötze übernimmt innerhalb der Buchholzer Feuerwehren zudem besondere Aufgaben im Bereich der Bahnerdung.',
-                ],
-            },
-            {
-                title: '500.000 Euro für ein neues Regenwasserbecken',
-                paragraphs: [
-                    'Im Bereich der Regenwasserbeseitigung ist für Sprötze eine größere Investition vorgesehen. Im Jahr 2028 soll ein neues **Regenwasserbecken für 500.000 Euro** gebaut werden.',
-                    'Die Maßnahme ist Bestandteil des städtischen Mehrjahresprogramms zum Ausbau der Regenwasserkanalisation. Im Haushaltsjahr 2027 ist bereits eine entsprechende Verpflichtungsermächtigung vorgesehen.',
-                    'Darüber hinaus möchte die Stadt 2027 ein gesamtstädtisches Starkregenvorsorgekonzept erstellen. Hierfür sind 100.000 Euro eingeplant, denen erwartete Fördermittel von 72.000 Euro gegenüberstehen.',
-                    'Das Konzept soll dazu beitragen, Gefährdungen durch Starkregen besser zu erkennen und geeignete Vorsorgemaßnahmen zu entwickeln. Auch für Sprötze ist dies angesichts der zunehmenden Bedeutung von Starkregenereignissen relevant.',
-                    'Der genaue Standort und die technische Ausgestaltung des neuen Regenwasserbeckens werden in den vorliegenden Haushaltserläuterungen nicht näher beschrieben.',
-                ],
-            },
-            {
-                title: 'Neuer Spielplatz an der Niedersachsenstraße',
-                paragraphs: [
-                    'Eine weitere für Sprötze interessante Maßnahme findet sich im Teilhaushalt des Kommunalbetriebs. Dort wird ausdrücklich der **Neubau des Spielplatzes an der Niedersachsenstraße** genannt.',
-                    'Für die Anschaffung und Erneuerung größerer Spielgeräte auf den Spielplätzen im Stadtgebiet und in den Ortschaften sind insgesamt 40.000 Euro im Jahr 2027 und 210.000 Euro im Jahr 2028 vorgesehen.',
-                    'Neben dem neuen Spielplatz an der Niedersachsenstraße nennt die Verwaltung insbesondere Maßnahmen an den Spielplätzen im Pütjerweg und im Amselweg.',
-                    'Ein eigener Kostenansatz ausschließlich für den Sprötzer Spielplatz wird in den Erläuterungen nicht ausgewiesen.',
-                    'Unabhängig davon enthält der eigene Teilhaushalt Sprötzes weiterhin jährlich 2.000 Euro für die Anschaffung von Spielgeräten sowie weitere Mittel für kleinere Anschaffungen und die Unterhaltung von Spiel- und Bolzplätzen.',
-                ],
-            },
-            {
-                title: 'Friedhof Sprötze: Bestattungsbäume und neue Heizung',
-                paragraphs: [
-                    'Auf dem Sprötzer Friedhof soll das Angebot an Bestattungsmöglichkeiten erweitert werden. Für die **Neuanlage von Bestattungsbäumen sind 29.000 Euro im Jahr 2027** vorgesehen.',
-                    'Damit soll eine weitere Bestattungsform auf dem örtlichen Friedhof ermöglicht werden.',
+                    {type: "subheading", text: "Regenwasserbecken"},
+                    'Im Bereich der Regenwasserbeseitigung ist für Sprötze eine größere Investition vorgesehen. Im Jahr 2028 soll ein neues **Regenwasserbecken für 500.000 Euro** gebaut werden. Die Maßnahme ist Bestandteil des städtischen Mehrjahresprogramms zum Ausbau der Regenwasserkanalisation.',
+                    {type: "subheading", text: "Neuer Spielplatz an der Niedersachsenstraße"},
+                    'Eine weitere für Sprötze interessante Maßnahme findet sich im Teilhaushalt des Kommunalbetriebs. Dort wird ausdrücklich der **Neubau des Spielplatzes an der Niedersachsenstraße** genannt. Für die Anschaffung und Erneuerung größerer Spielgeräte auf den Spielplätzen im Stadtgebiet und in den Ortschaften sind insgesamt **40.000 Euro im Jahr 2027** und **210.000 Euro im Jahr 2028** vorgesehen.',
+                    {type: "subheading", text: "Bestattungsbäume und neue Heizung für den Friedhof"},
+                    'Auf dem Sprötzer Friedhof soll das Angebot an Bestattungsmöglichkeiten erweitert werden. Für die **Neuanlage von Bestattungsbäumen sind 29.000 Euro im Jahr 2027** vorgesehen. Damit soll eine weitere Bestattungsform auf dem örtlichen Friedhof ermöglicht werden.',
                     'Darüber hinaus sind im Investitionsplan **40.000 Euro für eine Infrarotheizung in der Sprötzer Friedhofskapelle** im Jahr 2027 ausgewiesen. Ziel ist eine Verringerung des Wärmeverbrauchs.',
-                    'Für die Erweiterung der Rasengräber und des Pumpenplatzes weist der Haushaltsentwurf ein bisheriges Gesamtinvestitionsvolumen von rund 139.500 Euro aus. Weitere neue Mittel sind hierfür ab 2027 nicht eingeplant.',
-                ],
-            },
-            {
-                title: 'Straßen, Radwege und öffentliche Infrastruktur',
-                paragraphs: [
+                    'Für die **Erweiterung der Rasengräber und des Pumpenplatzes** weist der Haushaltsentwurf ein bisheriges Gesamtinvestitionsvolumen von **rund 139.500 Euro** aus. Weitere neue Mittel sind hierfür ab 2027 nicht eingeplant.',
+                    {type: "subheading", text: "Straßen, Radwege und öffentliche Infrastruktur"},
                     'Im städtischen Mehrjahresprogramm für den Straßenausbau werden für 2027 und 2028 mehrere größere Maßnahmen genannt. Ein größeres Straßenbauvorhaben unmittelbar in Sprötze wird in den vorliegenden Erläuterungen jedoch nicht ausdrücklich aufgeführt.',
                     'Für die laufende Unterhaltung von Straßen, Wegen, Treppen, Fahrradabstellanlagen und Buswartehäuschen stehen dem Kommunalbetrieb stadtweit jährlich 750.000 Euro zur Verfügung.',
                     'Zusätzlich sind jährlich 130.000 Euro für Materialien zur Instandsetzung nicht ausgebauter Straßen und Wege vorgesehen.',
-                    'Auch für kleinere Radverkehrsmaßnahmen, Verbesserungen der Straßenbeleuchtung und den barrierefreien Umbau von Bushaltestellen stehen gesamtstädtische Mittel zur Verfügung.',
-                    'Welche konkreten Maßnahmen davon in Sprötze umgesetzt werden, geht aus den allgemeinen Haushaltsansätzen noch nicht hervor.',
-                ],
-            },
-            {
-                title: 'Wie viel Geld steht dem Ortsrat Sprötze zur Verfügung?',
-                paragraphs: [
+                    {type: "subheading", text: "Wie viel Geld steht dem Ortsrat Sprötze zur Verfügung?"},
                     'Neben den größeren städtischen Investitionen verfügt der Ortsrat Sprötze über eigene Haushaltsmittel für örtliche Aufgaben, die Unterstützung von Vereinen und Einrichtungen sowie kleinere Investitionen.',
                     'Für 2027 und 2028 sieht der Haushaltsentwurf eine jährliche Zuweisung aus dem städtischen Kernhaushalt von **38.300 Euro** vor. Gegenüber 2026 entspricht dies einer Erhöhung um 200 Euro.',
                     { type: 'subheading', text: 'Haushaltsjahr 2027' },
@@ -992,12 +937,8 @@ export const articles: ArticleModel[] = [
                         ],
                     },
                     'Ein großer Teil der Mittel ist bereits für konkrete Aufgaben und Zuschüsse vorgesehen. Der rechnerische Überschuss ist daher ein wichtiger Anhaltspunkt für den verbleibenden finanziellen Spielraum innerhalb der vorliegenden Planung.',
-                ],
-            },
-            {
-                title: 'Unterstützung für Vereine und Dorfleben',
-                paragraphs: [
-                    'Ein wesentlicher Bestandteil des eigenen Ortsratsbudgets ist die Unterstützung der örtlichen Vereine, Einrichtungen und Veranstaltungen.',
+                    {type: 'subheading', text: 'Unterstützung für Vereine und Dorfleben'},
+                    'Ein wesentlicher Bestandteil des Ortsratsbudgets ist die Unterstützung der örtlichen Vereine, Einrichtungen und Veranstaltungen.',
                     'Für die Jahre 2027 und 2028 sind folgende jährliche Zuschüsse vorgesehen:',
                     {
                         type: 'list',
@@ -1012,9 +953,8 @@ export const articles: ArticleModel[] = [
                             '**Frauenchor Heideklang:** 400 Euro',
                         ],
                     },
-                    'Für den Freundeskreis der Grundschule Sprötze sind zusätzlich 700 Euro im Jahr 2027 und **5.000 Euro im Jahr 2028** eingeplant.',
-                    'Insgesamt sieht der Haushaltsentwurf damit Zuschüsse an örtliche Vereine und Einrichtungen von 19.900 Euro im Jahr 2027 und 24.200 Euro im Jahr 2028 vor.',
-                    'Weitere Mittel stehen unter anderem für Gemeinschaftsveranstaltungen, die Unterhaltung von Grünanlagen, Spielplätzen und Defibrillatoren sowie für kleinere Anschaffungen zur Verfügung.',
+                    'Für den **Freundeskreis der Grundschule Sprötze** sind zusätzlich **700 Euro im Jahr 2027** und **5.000 Euro im Jahr 2028** eingeplant.',
+                    'Insgesamt sieht der Haushaltsentwurf damit Zuschüsse an örtliche Vereine und Einrichtungen von 19.900 Euro im Jahr 2027 und 24.200 Euro im Jahr 2028 vor. Weitere Mittel stehen unter anderem für Gemeinschaftsveranstaltungen, die Unterhaltung von Grünanlagen, Spielplätzen und Defibrillatoren sowie für kleinere Anschaffungen zur Verfügung.',
                 ],
             },
             {
@@ -1033,9 +973,7 @@ export const articles: ArticleModel[] = [
                             '**Rampen an der Tigerbrücke:** 1,63 Millionen Euro',
                         ],
                     },
-                    'Die Stadt rechnet für diese Maßnahmen mit Zuschüssen von insgesamt rund 10 Millionen Euro. Der verbleibende städtische Eigenanteil liegt damit bei rund 11,6 Millionen Euro.',
-                    'Für die Südtangente, die Veloroute und den Park-and-Ride-Parkplatz sind ab 2028 erste Baukosten eingeplant. Die Umsetzung des neuen ZOB ist für die Jahre 2029 bis 2031 vorgesehen.',
-                    'Darüber hinaus sollen 2027 die beiden Fahrstühle an der Wohlaubrücke für insgesamt 400.000 Euro erneuert werden.',
+                    'Die Stadt rechnet für diese Maßnahmen mit **Zuschüssen von insgesamt rund 10 Millionen Euro**. Der verbleibende städtische Eigenanteil liegt damit bei rund 11,6 Millionen Euro.',
                 ],
             },
             {
@@ -1082,8 +1020,7 @@ export const articles: ArticleModel[] = [
                 title: 'Wie geht es weiter?',
                 paragraphs: [
                     'Der Entwurf des Doppelhaushaltes wurde am 9. November 2026 in den neu gewählten Stadtrat eingebracht. Am 4. Dezember 2026 wurden der Haushaltsentwurf und die Erläuterungen der Fachbereiche im Ausschuss für Wirtschaft, Finanzen, Verwaltung und Digitalisierung behandelt.',
-                    'Im Rahmen der weiteren Haushaltsberatungen können die politischen Gremien Änderungen an den vorgesehenen Einnahmen, Ausgaben und Investitionen vornehmen.',
-                    'Auch die Ortsräte sind anzuhören, soweit ihre Aufgaben und Haushaltsmittel betroffen sind. Die endgültige Entscheidung über den Doppelhaushalt trifft der Rat der Stadt Buchholz.',
+                    'Im Rahmen der weiteren Haushaltsberatungen können die politischen Gremien Änderungen an den vorgesehenen Einnahmen, Ausgaben und Investitionen vornehmen. Auch die Ortsräte sind anzuhören, soweit ihre Aufgaben und Haushaltsmittel betroffen sind. Die endgültige Entscheidung über den Doppelhaushalt trifft der Rat der Stadt Buchholz.',
                     '**Alle hier dargestellten Zahlen beziehen sich auf den Haushaltsentwurf vom November 2026 beziehungsweise die ergänzenden Verwaltungsvorlagen.** Sie können sich im weiteren Beratungsverfahren noch verändern.',
                 ],
             },
@@ -1091,19 +1028,6 @@ export const articles: ArticleModel[] = [
                 title: 'Weiterführende Informationen',
                 paragraphs: [
                     'Die vollständigen Haushaltsunterlagen enthalten neben dem Gesamthaushalt auch die einzelnen Teilhaushalte, Investitionsübersichten und Erläuterungen zu den vorgesehenen Maßnahmen.',
-                    'Besonders interessant für Sprötze sind folgende Abschnitte des Haushaltsentwurfs:',
-                    {
-                        type: 'list',
-                        items: [
-                            'Vorbericht – Zusammenfassung und Investitionsschwerpunkte',
-                            'Seiten 59–64 – Teilhaushalt der Ortschaft Sprötze',
-                            'Seiten 113–142 – Kinder, Jugend und Sport',
-                            'Seiten 149–168 – Bürgerservice, Ordnung und Gewerbe einschließlich Feuerwehr',
-                            'Seiten 199–217 – Tiefbau und Bauverwaltung',
-                            'Seiten 219–226 – Hochbau',
-                            'Seiten 235–241 – Grün- und Stadtbildpflege, Friedhofswesen',
-                        ],
-                    },
                     {
                         type: 'link',
                         text: 'Informationen der Stadt Buchholz zum städtischen Haushalt',
