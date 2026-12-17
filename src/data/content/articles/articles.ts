@@ -1041,12 +1041,7 @@ export const articles: ArticleModel[] = [
                     {
                         type: 'link',
                         text: 'Entwurf Doppelhaushalt 2027/2028, November 2026',
-                        href: 'https://www.buchholz.de/rathaus/buergerservice-und-informationen/allgemeiner-buergerservice/der-haushalt-der-stadt/',
-                    },
-                    {
-                        type: 'link',
-                        text: 'Blitz Aktuell: Einbringung Haushalt 2027/2028',
-                        href: 'https://www.blitzaktuell.de/einbringung-haushalt-2027-2028/',
+                        href: 'https://www.buchholz.de/allris/vo020?4--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1013323&refresh=false&TOLFDNR=1020089',
                     },
                     {
                         type: 'link',
@@ -1064,10 +1059,6 @@ export const articles: ArticleModel[] = [
             {
                 label: 'buchholz-aktuell',
                 url: 'https://buchholz-aktuell.de'
-            },
-            {
-                label: 'Blitz Aktuell',
-                url: 'https://www.blitzaktuell.de'
             },
         ],
     },
