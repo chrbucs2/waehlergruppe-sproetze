@@ -1746,8 +1746,7 @@ export const news: NewsModel[] = [
                 ],
             },
         ],
-    },
-    {
+    },{
         id: 'abfallkalender-2027-gruenabfall-sproetze',
         slug: 'abfallkalender-2027-gruenabfall-sproetze',
         title: 'Abfallkalender 2027: Wichtige Änderung bei der Grünabfallannahme',
@@ -1757,17 +1756,41 @@ export const news: NewsModel[] = [
         summary: [
             'Die neue Broschüre **„Tipps & Termine 2027“ der Abfallwirtschaft Landkreis Harburg** ist erschienen. Sie enthält Abfuhrtermine und wichtige Informationen zur Abfallentsorgung. Alle Termine sind auch im [Online-Abfallkalender des Landkreises](https://www.landkreis-harburg.de/bauen-umwelt/abfallwirtschaft/abfallkalender/) abrufbar.',
             '**Wichtig für Sprötze:** Die Grünabfallannahme ist von Nenndorf zum **Heinz Husen Containerdienst am Trelder Berg** umgezogen.',
+            '**Achtung über die Feiertage:** Die Abfallannahmestellen bleiben vom **24. bis 27. Dezember** sowie vom **31. Dezember bis 3. Januar** geschlossen. Auch die Müllabfuhrtermine verschieben sich teilweise.',
         ],
         introduction: [
             'Die Abfallwirtschaft Landkreis Harburg hat ihre neue Informationsbroschüre **„Tipps & Termine 2027“** veröffentlicht. Die Verteilung an rund 120.000 Haushalte war für den 12. Dezember 2026 vorgesehen. Neben Informationen zur Mülltrennung und Abfallentsorgung enthält die Broschüre die **wichtigsten Abfuhrtermine**.',
+            'Auch für die Weihnachtsfeiertage und den Jahreswechsel gibt es wichtige Hinweise zu Schließzeiten und verschobenen Abfuhrterminen.',
         ],
         sections: [
             {
                 title: 'Neue Annahmestelle für Grünabfälle',
                 paragraphs: [
-                    'Grünabfälle können bei **Heinz Husen Containerdienst, Ritscherstraße 10, im Gewerbegebiet Trelder Berg** abgegeben werden.',
+                    'Grünabfälle können bei **Heinz Husen Containerdienst, Ritscherstraße 10, im Gewerbegebiet Trelder Berg** abgegeben werden. Die regulären Annahmezeiten sind montags bis freitags von 8 bis 16 Uhr.',
                     '**Achtung:** Die bisherige Entsorgungsanlage in **Nenndorf nimmt keine Grünabfälle mehr an!** In der neuen gedruckten Broschüre „Tipps & Termine 2027“ ist Nenndorf irrtümlich weiterhin als Annahmestelle aufgeführt.',
                     'Die **vierwöchentliche Straßensammlung für Grünabfälle** bleibt unverändert bestehen.',
+                ],
+            },
+            {
+                title: 'Schließzeiten zu Weihnachten und Silvester',
+                paragraphs: [
+                    'Über Weihnachten und den Jahreswechsel bleiben die Abfallannahmestellen des Landkreises Harburg an mehreren Tagen geschlossen. Das betrifft auch die **Grünabfallannahme bei Heinz Husen am Trelder Berg**.',
+                    '**Geschlossen ist an folgenden Tagen:**',
+                    {
+                        type: 'list',
+                        items: [
+                            '**24. bis 27. Dezember 2026** (Heiligabend bis Sonntag)',
+                            '**31. Dezember 2026 bis 3. Januar 2027** (Silvester bis Sonntag)',
+                        ],
+                    },
+                    'Diese Schließzeiten gelten unter anderem auch für die Müllumschlaganlage Nenndorf, die Wertstoffannahmestellen Ardestorf und Hanstedt, die Kompostplätze Drage und Tostedt-Todtglüsingen sowie die Elektroschrottannahme bei Re-El in Buchholz.',
+                    '**Zwischen den Feiertagen, vom 28. bis 30. Dezember, sind die kreiseigenen Anlagen regulär geöffnet.** Ab dem 4. Januar 2027 gelten dort wieder die üblichen Öffnungszeiten.',
+                ],
+            },
+            {
+                title: 'Müllabfuhr: Verschobene Termine beachten',
+                paragraphs: [
+                    'Durch die Weihnachtsfeiertage und den Jahreswechsel verschieben sich teilweise die gewohnten Abfuhrtermine für **Hausmüll, Bioabfall, Altpapier, Gelbe Säcke und Grünabfälle**. Die Änderungen sind bereits im Abfallkalender berücksichtigt. Es empfiehlt sich deshalb, gerade rund um die Feiertage noch einmal die aktuellen Termine zu überprüfen.',
                 ],
             },
             {
@@ -1775,26 +1798,15 @@ export const news: NewsModel[] = [
                 paragraphs: [
                     'Wer seine Abfuhrtermine nachschauen möchte, kann dafür bequem den **[Online-Abfallkalender des Landkreises Harburg](https://www.landkreis-harburg.de/bauen-umwelt/abfallwirtschaft/abfallkalender/)** nutzen. Dort sind die aktuellen Termine für die verschiedenen Abfallarten abrufbar. So lässt sich schnell nachsehen, wann die nächste Abholung ansteht.',
                 ],
-            },{
+            },
+            {
                 title: 'Weiterführende Informationen',
                 paragraphs: [
-                    'Weitere Informationen zum Abfallkalender 2027, zur Grünabfallannahme und zur Abfallentsorgung im Landkreis Harburg finden Sie bei folgenden Quellen:',
-                    {
-                        type: 'link',
-                        text: 'Abfallwirtschaft Landkreis Harburg – Offizielle Webseite',
-                        href: 'https://www.abfallwirtschaft.landkreis-harburg.de/',
-                        indent: true,
-                    },
+                    'Weitere Informationen zum Abfallkalender 2027 finden Sie unter folgender Quelle:',
                     {
                         type: 'link',
                         text: 'Landkreis Harburg – Online-Abfallkalender 2027',
                         href: 'https://www.landkreis-harburg.de/bauen-umwelt/abfallwirtschaft/abfallkalender/',
-                        indent: true,
-                    },
-                    {
-                        type: 'link',
-                        text: 'buchholz-aktuell – Tipps und Termine 2027 (03.12.2026)',
-                        href: 'https://buchholz-aktuell.de/buchholz/tipps-und-termine-2027-neue-infobroschuere-zur-abfallentsorgung-im-landkreis-harburg-21896/',
                         indent: true,
                     },
                 ],
