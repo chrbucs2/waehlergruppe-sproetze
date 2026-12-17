@@ -509,4 +509,30 @@ export const scheduleItems: ScheduleModel[] = [
             'Nach der Konstituierung des neuen Rates stehen die regulären politischen Beratungen und Entscheidungen der neuen Wahlperiode im Mittelpunkt.',
         ],
     },
+    {
+        id: 'ortsrat-sproetze-2027-01-19',
+        slug: 'ortsrat-sproetze-2027-01-19',
+        category: 'Ortsrat Sprötze',
+        date: '2027-01-19',
+        time: '19:00 Uhr',
+        title: 'Sitzung des Ortsrates Sprötze',
+        location: 'Schützenhaus Sprötze',
+        summary: [
+            'Der Ortsrat Sprötze kommt zu seiner ersten Sitzung im Jahr 2027 zusammen. Die Tagesordnung wird ergänzt, sobald sie vorliegt.',
+        ],
+        introduction: [
+            'Am 19. Januar 2027 findet die nächste Sitzung des Ortsrates Sprötze unter der Leitung der neuen Ortsbürgermeisterin statt.',
+            'Interessierte Einwohnerinnen und Einwohner sind herzlich eingeladen, am öffentlichen Teil der Sitzung teilzunehmen.',
+        ],
+        sections: [
+            {
+                title: 'Tagesordnung',
+                paragraphs: [
+                    'Die Themen der Sitzung werden an dieser Stelle ergänzt, sobald die Tagesordnung vorliegt.',
+                ],
+            },
+        ],
+        linkLabel: 'Zum Ratsinformationssystem',
+        link: 'https://www.buchholz.de/allris/tr010',
+    },
 ];
