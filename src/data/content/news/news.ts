@@ -1823,6 +1823,11 @@ export const news: NewsModel[] = [
                     '**Samstag:** Zwischen Tostedt und Sprötze wird ein Zweistundentakt angeboten. Die Weiterfahrt mit der Linie 4840 nach Buchholz ist samstags nicht vorgesehen.',
                     'Alle Haltestellen, Abfahrtszeiten und besonderen Verkehrshinweise sind im veröffentlichten Fahrplan aufgeführt.',
                 ],
+                image: {
+                    caption: 'Vereinfachter Linienverlauf der neuen Buslinie 4840',
+                    alt: 'Linienverlauf der neuen Buslinie 4840',
+                    src: '/images/news/buslinie-4840-linienverlauf.webp',
+                },
             },
             {
                 title: 'Was ändert sich bei der Linie 4037?',
