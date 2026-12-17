@@ -1801,4 +1801,61 @@ export const news: NewsModel[] = [
             },
         ],
     },
+    {
+        id: 'neue-buslinie-4840-sproetze-2027',
+        slug: 'neue-buslinie-4840-sproetze-2027',
+        title: 'Neue Buslinie 4840 für Sprötze ab Januar 2027',
+        publishedAt: '2026-12-17',
+        topicIds: ['verkehr', 'infrastruktur'],
+        summary: [
+            'Zum **1. Januar 2027** soll die **neue Buslinie 4840** starten. Die KVG hat inzwischen den konkreten Fahrplan veröffentlicht. Montags bis freitags verbindet die Linie **Tostedt, Kakenstorf, Trelde, Sprötze und Buchholz im Stundentakt**. Samstags fährt sie alle zwei Stunden zwischen Tostedt und Sprötze.',
+            'Gleichzeitig soll die bisherige Linie 4037 künftig direkt zwischen Buchholz und Hollenstedt verkehren und Sprötze nicht mehr bedienen.',
+        ],
+        introduction: [
+            'Die seit Längerem geplante **Buslinie 4840** nimmt nun konkrete Formen an. Die KVG hat den Fahrplan veröffentlicht, der **ab dem 1. Januar 2027** gelten soll.',
+            'Für Sprötze bedeutet die neue Linie eine regelmäßige **Verbindung über Trelde und Kakenstorf nach Tostedt**. Unter der Woche besteht außerdem eine direkte Busverbindung nach Buchholz. Auch die Bahnhöfe in Sprötze, Tostedt und Buchholz werden angebunden.',
+        ],
+        sections: [
+            {
+                title: 'So soll die neue Linie 4840 fahren',
+                paragraphs: [
+                    '**Montag bis Freitag:** Die Busse verkehren grundsätzlich stündlich zwischen Tostedt und Buchholz über Kakenstorf, Trelde und Sprötze. Der Fahrplan sieht Verbindungen vom frühen Morgen bis in den Abend vor.',
+                    '**Samstag:** Zwischen Tostedt und Sprötze wird ein Zweistundentakt angeboten. Die Weiterfahrt mit der Linie 4840 nach Buchholz ist samstags nicht vorgesehen.',
+                    'Alle Haltestellen, Abfahrtszeiten und besonderen Verkehrshinweise sind im veröffentlichten Fahrplan aufgeführt.',
+                ],
+            },
+            {
+                title: 'Was ändert sich bei der Linie 4037?',
+                paragraphs: [
+                    'Mit der Neuordnung des Busverkehrs wird auch die bisherige **Linie 4037** verändert. Sie soll künftig direkter von Buchholz über Trelde nach Hollenstedt fahren und **Sprötze nicht mehr bedienen**.',
+                    'Die neue Linie 4840 übernimmt damit eine wichtige Aufgabe bei der Verbindung Sprötzes mit Trelde und den umliegenden Orten. Für Fahrten nach Hollenstedt müssen künftig andere Verbindungen genutzt werden.',
+                    'Die Änderungen bei der Linie 4037 stehen laut KVG noch unter dem Vorbehalt der Genehmigung durch die Landesnahverkehrsgesellschaft Niedersachsen (LNVG).',
+                ],
+            },
+            {
+                title: 'Weiterführende Informationen',
+                paragraphs: [
+                    'Die vollständigen Fahrpläne und weitere Informationen zum Linienwechsel finden Sie hier:',
+                    {
+                        type: 'link',
+                        text: 'KVG – Neuer Fahrplan der Linie 4840 ab 01.01.2027 (PDF)',
+                        href: 'https://kvg-bus.de/harburg/?kvg_sp_pdf=01KXZPTDU5VL3LJNRP3RDL7PTIDFPW63GL',
+                        indent: true,
+                    },
+                    {
+                        type: 'link',
+                        text: 'KVG – Neuer Fahrplan der Linie 4037 ab 01.01.2027 (PDF)',
+                        href: 'https://kvg-bus.de/harburg/?kvg_sp_pdf=01KXZPTDQMV7XWPESEFJEZJJ2DKYYFAOOE',
+                        indent: true,
+                    },
+                    {
+                        type: 'link',
+                        text: 'KVG – Informationen zum Fahrplanwechsel am 1. Januar 2027',
+                        href: 'https://kvg-bus.de/harburg/fahrplanwechsel-zum-1-januar-2027/',
+                        indent: true,
+                    },
+                ],
+            },
+        ],
+    },
 ];
