@@ -1746,7 +1746,25 @@ export const news: NewsModel[] = [
                 ],
             },
         ],
-    },{
+    },
+    {
+        id: 'doppelhaushalt-2027-2028',
+        slug: 'doppelhaushalt-2027-2028-sproetze',
+        title: 'Doppelhaushalt 2027/2028: Was ist für Sprötze geplant?',
+        topicIds: ['haushalt'],
+        highlight: true,
+        publishedAt: '2026-12-15',
+        summary: [
+            'Die Stadt Buchholz plant **bis 2031 Investitionen von rund 123 Millionen Euro**. Gleichzeitig soll die Verschuldung aus Investitionskrediten auf über 103 Millionen Euro steigen.',
+            'Auch für Sprötze enthält der Haushaltsentwurf wichtige Vorhaben: **rund 12 Millionen Euro für den Umbau und die Erweiterung der Grundschule**, 500.000 Euro für ein neues Regenwasserbecken, einen neuen Mannschaftstransportwagen für die Feuerwehr, einen neuen Spielplatz an der Niedersachsenstraße sowie Investitionen auf dem Friedhof.',
+            'Wir haben die Haushaltsunterlagen ausgewertet und geben einen Überblick über die finanzielle Entwicklung der Stadt, die geplanten Investitionen in Sprötze und die Haushaltsmittel, die dem Ortsrat zur Verfügung stehen. Die Planungen können sich im weiteren Beratungsverfahren noch ändern.',
+        ],
+        articleLink: {
+            slug: 'buchholz-doppelhaushalt-2027-2028',
+            text: 'Doppelhaushalt 2027/2028 – Zahlen, Hintergründe und Vorhaben für Sprötze',
+        },
+    },
+    {
         id: 'abfallkalender-2027-gruenabfall-sproetze',
         slug: 'abfallkalender-2027-gruenabfall-sproetze',
         title: 'Abfallkalender 2027: Wichtige Änderung bei der Grünabfallannahme',

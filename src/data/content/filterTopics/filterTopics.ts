@@ -49,4 +49,9 @@ export const filterTopics = [
         label: 'Natur & Freizeit',
         description: 'Natur, Naherholung und Freizeitangebote rund um Sprötze.',
     },
+    {
+        id: 'haushalt',
+        label: 'Haushalt',
+        description: 'Haushaltsplanung, kommunale Finanzen und Investitionen mit Bedeutung für Buchholz und Sprötze.',
+    },
 ];
